@@ -1,4 +1,4 @@
-# 석현의 개발 기록
+# Seokhyeon Dev
 
 https://kbx1498.github.io
 
